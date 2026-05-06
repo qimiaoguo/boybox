@@ -41,6 +41,7 @@ export const categories: Category[] = [
       { name: "SQL 格式化", description: "SQL 语句美化、压缩，支持关键字高亮", icon: "🗃️", path: "/tools/sql-formatter" },
       { name: "HTML 实时预览", description: "在线编辑 HTML/CSS/JS 并实时预览效果", icon: "🌐", path: "/tools/html-preview" },
       { name: "AI Token 计数器", description: "估算文本在 GPT/Claude 等模型中的 Token 数", icon: "🤖", path: "/tools/token-counter" },
+      { name: "AI Agent 构建器", description: "设计 Agent 角色、流程、工具并生成提示词配置", icon: "🧠", path: "/tools/agent-builder" },
       { name: "CIDR/子网计算", description: "CIDR 地址解析、子网掩码与 IP 范围计算", icon: "🌐", path: "/tools/cidr-calculator" },
     ],
   },
